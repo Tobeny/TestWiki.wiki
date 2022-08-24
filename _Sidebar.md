@@ -1,6 +1,6 @@
 #### Modelo conceptual
 * [Modelo conceptual Benito](Modelo-conceptual-Benito)
-* Modelo conceptual Benito Zárate
+* [Modelo conceptual Benito Zárate](Modelo-conceptual-Benito-Zarate)
 * Modelo conceptual Unificado
 ---
 #### Historias de usuario
